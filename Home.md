@@ -23,5 +23,4 @@ US / CAN / MEX:
 | ytd         | year to date                 |
 | 01xx … 12xx | January … December           |
 | xx15        | 2015                         |
-|             |                              |
 
