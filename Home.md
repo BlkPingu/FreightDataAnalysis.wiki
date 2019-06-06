@@ -1,3 +1,12 @@
+Working with Hypothesis Tests:
+
+Means, T-Test etc
+
+0 Hypothesis vs alternate Hyptothesis
+
+
+
+
 Sources: 
 
 
